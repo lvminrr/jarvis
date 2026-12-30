@@ -1,5 +1,9 @@
 # Jarvis
 
+[![Le noyau rouge de Jarvis s'allume, puis Jarvis montre un trou noir, un moteur qui se démonte et un cerveau](images/jarvis.webp)](images/jarvis.mp4)
+
+Cliquez sur l'image pour voir le film avec le son. Les images viennent de la vraie interface de Jarvis et la voix est la sienne ; la demande est mise en scène pour le film.
+
 Jarvis est un assistant vocal pour Windows, en français. Dites son nom et votre demande : il répond à voix haute, agit sur le PC et dessine en 3D ce qu'il explique. La voix et l'écoute tournent sur votre ordinateur. La réflexion passe par l'IA de votre choix : Claude, ChatGPT, Gemini, Groq, Mistral, DeepSeek, Grok ou Cerebras.
 
 **[Télécharger Jarvis](../../releases/latest/download/Jarvis.zip)** (13 Mo, puis 2 à 4 Go pendant l'installation)
@@ -79,7 +83,7 @@ Il se souvient de ce que vous lui dites de durable. Le panneau Mémoire montre s
 
 Ouvrir, chercher, cliquer, écrire et modifier un fichier se font sans question. « Annule les modifications » remet les fichiers comme avant, pendant sept jours.
 
-Jarvis demande votre accord avant de supprimer, envoyer, publier, payer, éteindre le PC ou lancer un programme inconnu. Sans réponse en 90 secondes, il ne fait rien. Il n'a pas accès à un terminal. Le bouton « Arrêt d'urgence » coupe immédiatement ce qu'il est en train de faire.
+Jarvis demande votre accord avant de supprimer, envoyer, publier, payer, éteindre le PC, lancer un programme inconnu ou se mettre à jour. Sans réponse en 90 secondes, il ne fait rien. Il n'a pas accès à un terminal. Le bouton « Arrêt d'urgence » coupe immédiatement ce qu'il est en train de faire.
 
 Il se trompe parfois, comme toute IA. Relisez ce qui compte avant de dire oui.
 
@@ -93,6 +97,7 @@ Jarvis peut discuter avec vous dans Telegram : messages, vocaux, photos et fichi
 - L'IA choisie reçoit le texte de vos demandes, la fin de la conversation et les souvenirs utiles. Claude reçoit aussi les fichiers et les captures d'écran que vous lui faites lire.
 - Pendant les dix secondes qui suivent une réponse, ce qui se dit près du micro part aussi à l'IA, en texte, pour savoir si la phrase s'adresse à Jarvis.
 - Vos clés sont dans le coffre de Windows. Vos conversations et vos souvenirs restent dans le dossier `donnees`, sur ce PC.
+- Une fois par jour, Jarvis lit la page publique des versions sur GitHub. Il n'y envoie rien sur vous.
 - Aucune donnée n'est envoyée à l'auteur de Jarvis.
 
 ## En cas de problème
@@ -104,7 +109,11 @@ Jarvis peut discuter avec vous dans Telegram : messages, vocaux, photos et fichi
 
 ## Mettre à jour ou désinstaller
 
-Jarvis ne se met pas à jour tout seul. Les nouvelles versions sont annoncées sur la [page des versions](../../releases). Avec un compte GitHub, « Watch », « Custom », puis « Releases » vous prévient par e-mail.
+Jarvis regarde à son démarrage, puis une fois par jour, si une nouvelle version est sortie sur la [page des versions](../../releases). Si c'est le cas, il vous dit ce qu'elle apporte et vous demande s'il peut l'installer. Répondez « oui » : il la télécharge, vérifie le fichier, se ferme, puis revient quelques minutes plus tard et vous dit si tout s'est bien passé. Si l'installation échoue, il remet la version d'avant.
+
+Il propose chaque version une seule fois. Pour y revenir plus tard, dites-lui « Mets-toi à jour ».
+
+La version 1.0 ne sait pas encore le faire. Pour la quitter, ou si vous préférez mettre à jour à la main :
 
 1. Quittez Jarvis depuis son icône près de l'horloge.
 2. [Téléchargez le nouveau `Jarvis.zip`](../../releases/latest/download/Jarvis.zip) et extrayez-le.
