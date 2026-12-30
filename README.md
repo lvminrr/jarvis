@@ -104,7 +104,14 @@ Jarvis peut discuter avec vous dans Telegram : messages, vocaux, photos et fichi
 
 ## Mettre à jour ou désinstaller
 
-Pour mettre à jour, quittez Jarvis depuis son icône près de l'horloge, extrayez le nouveau zip par-dessus l'ancien dossier, puis relancez `Installer.bat`. Vos réglages et vos souvenirs sont gardés.
+Jarvis ne se met pas à jour tout seul. Les nouvelles versions sont annoncées sur la [page des versions](../../releases). Avec un compte GitHub, « Watch », « Custom », puis « Releases » vous prévient par e-mail.
+
+1. Quittez Jarvis depuis son icône près de l'horloge.
+2. [Téléchargez le nouveau `Jarvis.zip`](../../releases/latest/download/Jarvis.zip) et extrayez-le.
+3. Copiez tout le contenu du nouveau dossier `Jarvis` dans l'ancien, celui où se trouve `Installer.bat`, et acceptez de remplacer les fichiers. Ne supprimez pas l'ancien dossier : il contient vos données.
+4. Double-cliquez sur `Installer.bat` dans l'ancien dossier. Il télécharge seulement ce qui a changé, puis ouvre Jarvis.
+
+Vos réglages, vos souvenirs et vos clés sont gardés.
 
 Pour désinstaller, retirez d'abord vos clés dans Réglages, éteignez « Démarrer avec Windows », quittez Jarvis, puis supprimez son dossier et ses raccourcis.
 
