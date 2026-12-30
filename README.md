@@ -109,7 +109,7 @@ Jarvis peut discuter avec vous dans Telegram : messages, vocaux, photos et fichi
 
 ## Mettre à jour ou désinstaller
 
-Jarvis regarde à son démarrage, puis une fois par jour, si une nouvelle version est sortie sur la [page des versions](../../releases). Si c'est le cas, il vous dit ce qu'elle apporte et vous demande s'il peut l'installer. Répondez « oui » : il la télécharge, vérifie le fichier, se ferme, puis revient quelques minutes plus tard et vous dit si tout s'est bien passé. Si l'installation échoue, il remet la version d'avant.
+À partir de la version 1.1, Jarvis regarde à son démarrage, puis une fois par jour, si une nouvelle version est sortie sur la [page des versions](../../releases). Si c'est le cas, il vous dit ce qu'elle apporte et vous demande s'il peut l'installer. Répondez « oui » : il la télécharge, vérifie le fichier, se ferme, puis revient quelques minutes plus tard et vous dit si tout s'est bien passé. Si l'installation échoue, il remet la version d'avant.
 
 Il propose chaque version une seule fois. Pour y revenir plus tard, dites-lui « Mets-toi à jour ».
 
